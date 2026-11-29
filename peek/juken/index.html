@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PEEK ENGLISH 受験生向けのご案内</title>
-<meta name="description" content="読んでるだけで受験の英単語を覚える。iPhone の Safari で使える PEEK ENGLISH の、受験生向けのご案内です。">
+<title>PEEK ENGLISH 学生応援キャンペーン</title>
+<meta name="description" content="学生応援キャンペーン。このページからコード JUKEN480 を使った方は、最初の1年が480円（通常 年額980円）。iPhone の Safari で使える PEEK ENGLISH。">
 <!-- 紙で配る QR の行き先（docs/ADS.md 5章）。サポートページからはリンクしない。検索にも載せない。 -->
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="../style.css">
@@ -56,11 +56,56 @@
     }
 
     .code { text-align: center; color: var(--muted); font-size: 14px; }
+
+    /* 学生応援キャンペーン。動画の最後の帯と同じ黄色（video/src/AdStudent.tsx の CampaignBlock） */
+    .campaign {
+        margin: 0 0 28px;
+        padding: 22px 20px 20px;
+        border-radius: 20px;
+        background: #ffe45c;
+        color: #16323f;
+        text-align: center;
+    }
+
+    .campaign .tag {
+        display: inline-block;
+        margin: 0 0 12px;
+        padding: 4px 14px;
+        border-radius: 999px;
+        background: #16323f;
+        color: #ffe45c;
+        font-size: 15px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+    }
+
+    .campaign .for { margin: 0 0 6px; font-size: 16px; font-weight: 700; }
+    .campaign .was { margin: 0; font-size: 16px; font-weight: 600; }
+    .campaign .was s { text-decoration-thickness: 2px; }
+    .campaign .now { margin: 2px 0 6px; font-size: 22px; font-weight: 800; line-height: 1.3; }
+    .campaign .now strong { font-size: 46px; letter-spacing: 0.01em; }
+    .campaign .terms { margin: 0; font-size: 13px; line-height: 1.6; }
+    .campaign .redeem { margin: 18px 0 8px; background: #16323f; color: #fff; }
+    .campaign .code { color: #16323f; margin: 0; }
+    .campaign .code strong { color: #16323f; font-size: 18px; }
+
+    .price th, .price td { vertical-align: top; }
+    .price .off { color: var(--muted); text-decoration: line-through; font-weight: 400; }
     .code strong { letter-spacing: 0.08em; color: var(--fg); }
 </style>
 </head>
 <body>
 <main>
+
+<section class="campaign">
+    <p class="tag">学生応援キャンペーン</p>
+    <p class="for">このページからコードを使った方は</p>
+    <p class="was">通常 <s>年額980円</s></p>
+    <p class="now">最初の1年 <strong>480円</strong></p>
+    <p class="terms">7日間無料のあとに始まります。先着1,000名まで。<br>2年目からは通常の年額980円で自動更新です。</p>
+    <a class="redeem" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6806466301&amp;code=JUKEN480">App Store でコードを使う</a>
+    <p class="code">コード：<strong>JUKEN480</strong></p>
+</section>
 
 <h1 class="hook">読んでるだけで<br>受験の英単語を覚える</h1>
 <p class="lead">PEEK ENGLISH は、iPhone の Safari で記事を読んでいるときに、日本語の言葉の上に英単語を出す機能拡張です。いつもの読みものの中で、受験の英単語に出会えます。</p>
@@ -76,11 +121,11 @@
 </div>
 <p>アプリで目標を選べます。「共通テスト用」は1,352語、「難関大学受験用」は2,544語です。共通テスト用の語は、共通テスト本試験の3年分（2024〜2026年）の英文で確かめて選んでいます。</p>
 
-<h2>料金</h2>
+<h2>料金（学生応援キャンペーン）</h2>
 <table class="price">
     <tr><th>はじめの7日間</th><td>7日間無料</td></tr>
-    <tr><th>最初の1年</th><td>480円</td></tr>
-    <tr><th>2年目から</th><td>年額980円</td></tr>
+    <tr><th>最初の1年</th><td>480円 <span class="off">通常 年額980円</span></td></tr>
+    <tr><th>2年目から</th><td>年額980円（通常の料金）</td></tr>
 </table>
 <ul>
     <li>このコードを使うと、<strong>7日間無料のあと、最初の1年が480円</strong>になります。</li>
@@ -89,12 +134,12 @@
     <li><strong>2年目からは年額980円で、自動で更新されます。</strong>更新しない場合は、更新日の24時間前までに解約してください。</li>
     <li>料金がかかる日は、引き換えの画面に表示されます。確かめてから進んでください。</li>
     <li>解約は、iPhone の「設定」→ いちばん上のご自身の名前 →「サブスクリプション」から行えます。</li>
-    <li>引き換えられる数には限りがあります。</li>
+    <li>このページのコードは先着1,000名までです。数に達すると引き換えられなくなります。</li>
 </ul>
 
 <a class="redeem" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6806466301&amp;code=JUKEN480">App Store でコードを使う</a>
 <p class="code">コード：<strong>JUKEN480</strong></p>
-<p>ボタンを押すと、App Store の引き換えの画面が開きます。</p>
+<p>ボタンを押すと、App Store の引き換えの画面が開きます。LINE や Instagram などのアプリの中でこのページを開いたときは、右上のメニューから「Safari で開く」を選んでから押してください。</p>
 
 <footer>
     <a href="../">サポート</a>
