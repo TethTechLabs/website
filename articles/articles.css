@@ -81,3 +81,19 @@
 }
 .art-foot .disclaimer { color: var(--text); }
 .pc-img-link { display: block; }
+
+/* 手書き風の図（記事フォルダの SVG を埋め込む） */
+.art-fig { margin: 1.6em 0; }
+.art-fig svg { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
+.art-fig figcaption { font-size: 0.8125rem; line-height: 1.7; color: var(--text-muted); margin-top: 8px; }
+
+/* 記事の区画の名前（運営元の屋号は前に出さず、フッターに小さく置く） */
+.art-logo { font-size: 1rem; }
+.art-operator { font-size: 0.75rem; opacity: 0.75; margin-top: 6px; }
+
+/* 広告の表記：枠やバッジは付けず、日付の下に小さく置く。ボタンの下にも書く。 */
+.pr-notice { background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 28px; font-size: 0.75rem; color: var(--text-light); }
+.art-meta-top { margin-bottom: 4px; }
+.buy-note { font-size: 0.6875rem; line-height: 1.6; color: var(--text-light); margin: 6px 0 0; }
+.art-body > .buy-row + .buy-note { margin: -1.1em 0 1.5em; }
+.cmp-hint + .buy-note { margin: -1.2em 0 1.5em; }
