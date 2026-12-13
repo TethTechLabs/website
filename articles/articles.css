@@ -1,0 +1,83 @@
+/* 記事ページ用。色・フォントは /css/styles.css の変数を使う。スマホ（幅375px前後）を基準に組む。 */
+.art-nav { font-size: 0.875rem; color: var(--text-muted); text-decoration: none; padding: 12px 0; }
+.art-nav:hover, .art-nav[aria-current] { color: var(--navy); }
+
+.art-main { flex: 1; background: var(--paper); padding: 20px 0 56px; }
+.art { max-width: 720px; margin: 0 auto; padding: 0 18px; }
+
+.draft-banner { background: #fff4d6; border: 1px solid #e6c766; border-radius: 8px; padding: 8px 12px; font-size: 0.8125rem; margin-bottom: 12px; }
+
+.pr-notice { font-size: 0.75rem; line-height: 1.6; color: var(--text-muted); background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; margin-bottom: 20px; }
+.pr-badge { display: inline-block; font-weight: 700; font-size: 0.6875rem; letter-spacing: 0.04em; color: var(--white); background: var(--text-muted); border-radius: 4px; padding: 0 6px; margin-right: 8px; }
+
+.art-title { font-size: 1.5rem; line-height: 1.45; font-weight: 700; color: var(--navy); letter-spacing: 0; text-wrap: balance; }
+.art-meta { font-size: 0.75rem; color: var(--text-light); margin: 10px 0 28px; }
+
+.art-body { font-size: 1rem; line-height: 1.9; }
+.art-body > p { margin: 0 0 1.25em; }
+.art-body h2 { font-size: 1.25rem; line-height: 1.5; color: var(--navy); margin: 2.6em 0 0.9em; padding-bottom: 0.4em; border-bottom: 2px solid var(--border); }
+.art-body h3 { font-size: 1.0625rem; line-height: 1.5; color: var(--navy); margin: 1.9em 0 0.6em; }
+.art-body ul, .art-body ol { margin: 0 0 1.25em; padding-left: 1.4em; }
+.art-body li { margin-bottom: 0.45em; }
+.art-body a { color: var(--accent); text-underline-offset: 3px; }
+
+/* 比較表：1列目（項目名）を固定して横スクロール */
+.cmp-wrap, .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); margin: 0 -6px; }
+.cmp-wrap:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cmp, .tbl-wrap table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 0.875rem; line-height: 1.6; }
+.cmp th, .cmp td, .tbl-wrap th, .tbl-wrap td { padding: 10px 12px; border-bottom: 1px solid var(--border-soft); text-align: left; vertical-align: top; }
+.cmp tr:last-child > *, .tbl-wrap tr:last-child > * { border-bottom: 0; }
+.cmp td, .cmp thead th { min-width: 148px; }
+.cmp thead th { font-weight: 600; color: var(--navy); background: var(--off-white); }
+.cmp th:first-child { position: sticky; left: 0; z-index: 1; min-width: 84px; width: 84px; background: var(--off-white); font-weight: 500; color: var(--text-muted); font-size: 0.8125rem; border-right: 1px solid var(--border); }
+.cmp .is-main { background: var(--accent-soft); }
+.cmp-model, .cmp-date { display: block; font-size: 0.6875rem; font-weight: 400; color: var(--text-light); }
+.cmp-hint { font-size: 0.75rem; color: var(--text-light); margin: 6px 0 1.5em; }
+.cmp .buy-row { flex-direction: column; gap: 6px; margin: 0; }
+.cmp .buy { min-height: 40px; font-size: 0.8125rem; }
+.tbl-wrap { margin-bottom: 1.25em; }
+.tbl-wrap thead th { background: var(--off-white); color: var(--navy); }
+
+/* 商品カード */
+.product-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 16px; margin: 1.5em 0; }
+.pc-img { display: block; width: 100%; max-width: 280px; height: auto; aspect-ratio: 1; object-fit: contain; margin: 0 auto 12px; }
+.pc-maker { font-size: 0.75rem; color: var(--text-muted); }
+.pc-name { font-weight: 600; color: var(--navy); line-height: 1.5; }
+.pc-model { font-weight: 400; font-size: 0.8125rem; color: var(--text-muted); margin-left: 4px; }
+.pc-price { font-size: 1.25rem; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.pc-date { font-size: 0.75rem; font-weight: 400; color: var(--text-light); margin-left: 2px; }
+.pc-review { font-size: 0.8125rem; color: var(--text-muted); }
+
+/* 購入ボタン：指で押せる高さ（48px）を確保 */
+.buy-row { display: flex; gap: 10px; margin: 14px 0 0; }
+.art-body > .buy-row { margin: 0 0 1.5em; }
+.buy { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px; border-radius: 10px; font-size: 0.9375rem; font-weight: 600; text-decoration: none; text-align: center; }
+.art-body a.buy-amazon { background: #ffd814; color: #0f1111; }
+.art-body a.buy-rakuten { background: #bf0000; color: #fff; }
+.buy:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+
+.art-foot { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.75rem; line-height: 1.7; color: var(--text-muted); }
+.art-foot p:empty { display: none; }
+.art-foot p + p { margin-top: 6px; }
+
+.art-site-footer { padding: 24px 18px; text-align: center; font-size: 0.8125rem; }
+.art-site-footer a { color: inherit; }
+
+/* 一覧 */
+.idx-list { list-style: none; padding: 0; }
+.idx-item a { display: block; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; text-decoration: none; color: inherit; }
+.idx-title { display: block; font-weight: 600; color: var(--navy); line-height: 1.5; }
+.idx-desc { display: block; font-size: 0.8125rem; color: var(--text-muted); margin: 4px 0 6px; }
+.idx-item time { font-size: 0.75rem; color: var(--text-light); }
+
+@media (min-width: 720px) {
+  .art-main { padding-top: 40px; }
+  .art-title { font-size: 1.875rem; }
+  .cmp-wrap, .tbl-wrap { margin-left: 0; margin-right: 0; }
+  .cmp-hint { display: none; }
+  .product-card { display: flex; gap: 20px; align-items: center; }
+  .pc-img { width: 200px; margin: 0; }
+  .pc-body { flex: 1; }
+}
+.art-foot .disclaimer { color: var(--text); }
+.pc-img-link { display: block; }
