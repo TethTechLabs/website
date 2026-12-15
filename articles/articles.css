@@ -97,3 +97,9 @@
 .buy-note { font-size: 0.6875rem; line-height: 1.6; color: var(--text-light); margin: 6px 0 0; }
 .art-body > .buy-row + .buy-note { margin: -1.1em 0 1.5em; }
 .cmp-hint + .buy-note { margin: -1.2em 0 1.5em; }
+
+/* あきのひとこと（::aki） */
+.aki-note { display: flex; gap: 12px; align-items: flex-start; margin: 1.6em 0; padding: 14px 16px; background: #fffdf6; border: 2px dashed #e8743b; border-radius: 14px 18px 12px 16px; }
+.aki-face { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #e8743b; color: #fff; display: flex; align-items: center; justify-content: center; font-family: "Yomogi", "Klee One", "Hiragino Maru Gothic ProN", sans-serif; font-size: 1.25rem; }
+.aki-note p { margin: 0; line-height: 1.8; }
+.aki-note .aki-label { font-family: "Yomogi", "Klee One", "Hiragino Maru Gothic ProN", sans-serif; font-size: 0.875rem; color: #c8551f; margin-bottom: 2px; }
