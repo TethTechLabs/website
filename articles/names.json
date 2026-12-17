@@ -1,4 +1,22 @@
 {
+ "anker-zolo-a1688-hikaku": {
+  "name": "Anker Zolo Power Bank A1688",
+  "main": "anker-zolo-a1688",
+  "products": {
+   "anker-zolo-a1688": {
+    "name": "Anker Zolo Power Bank",
+    "model": "A1688"
+   },
+   "elecom-ec-c59mn": {
+    "name": "エレコム 半固体電池モバイルバッテリー",
+    "model": "EC-C59MN"
+   },
+   "cio-smartcobypro-cable": {
+    "name": "CIO SMARTCOBY Pro CABLE",
+    "model": "SMARTCOBYPRO-35W-CABLE-C"
+   }
+  }
+ },
  "elgato-stream-deck-mk2-hikaku": {
   "name": "Stream Deck MK.2",
   "main": "elgato-stream-deck-mk2",
