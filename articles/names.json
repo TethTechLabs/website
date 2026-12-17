@@ -1,0 +1,128 @@
+{
+ "elgato-stream-deck-mk2-hikaku": {
+  "name": "Stream Deck MK.2",
+  "main": "elgato-stream-deck-mk2",
+  "products": {
+   "elgato-stream-deck-mk2": {
+    "name": "Elgato Stream Deck MK.2",
+    "model": "10GBA9900-JP"
+   },
+   "logicool-mx-creative-console": {
+    "name": "ロジクール MX クリエイティブ コンソール",
+    "model": "KXCCGR"
+   },
+   "ulanzi-d200x": {
+    "name": "Ulanzi D200X ストリームコントローラー",
+    "model": "D200X"
+   }
+  }
+ },
+ "panasonic-np-tsk2-hikaku": {
+  "name": "パナソニックの食洗機NP-TSK2",
+  "main": "panasonic-np-tsk2",
+  "products": {
+   "panasonic-np-tsk2": {
+    "name": "パナソニック 食器洗い乾燥機 スリムタイプ",
+    "model": "NP-TSK2"
+   },
+   "toshiba-dws-33b": {
+    "name": "東芝 卓上型食器洗い乾燥機",
+    "model": "DWS-33B"
+   },
+   "siroca-ss-m171": {
+    "name": "シロカ 食器洗い乾燥機 ベーシックシリーズ",
+    "model": "SS-M171"
+   }
+  }
+ },
+ "apple-airpods-pro-3-hikaku": {
+  "name": "AirPods Pro 3",
+  "main": "apple-airpods-pro-3",
+  "products": {
+   "apple-airpods-pro-3": {
+    "name": "Apple AirPods Pro 3",
+    "model": "MFHP4J/A"
+   },
+   "sony-wf-1000xm6": {
+    "name": "ソニー ワイヤレスノイズキャンセリングステレオヘッドセット",
+    "model": "WF-1000XM6"
+   },
+   "bose-qc-ultra-earbuds-2": {
+    "name": "Bose QuietComfort Ultra Earbuds",
+    "model": "QCULTRAEB2ndBLK"
+   }
+  }
+ },
+ "wahei-re-7758-hikaku": {
+  "name": "パリージュ レンジパンスリムRE-7758",
+  "main": "wahei-re-7758",
+  "products": {
+   "wahei-re-7758": {
+    "name": "和平フレイズ パリージュ レンジパンスリム",
+    "model": "RE-7758"
+   },
+   "toffy-k-mw5": {
+    "name": "ラドンナ Toffy 電子レンジ用ダブルグリルプレート",
+    "model": "K-MW5"
+   },
+   "toplan-tksm-33": {
+    "name": "東京企画販売 レンジで焼ケール 角型",
+    "model": "TKSM-33"
+   }
+  }
+ },
+ "sharp-kn-hw24k-hikaku": {
+  "name": "ホットクックKN-HW24K",
+  "main": "sharp-kn-hw24k",
+  "products": {
+   "sharp-kn-hw24k": {
+    "name": "シャープ 水なし自動調理鍋 ヘルシオ ホットクック 2.4L",
+    "model": "KN-HW24K"
+   },
+   "panasonic-nf-ac1000": {
+    "name": "パナソニック 自動調理なべ オートクッカー ビストロ",
+    "model": "NF-AC1000"
+   },
+   "iris-dac-ib2": {
+    "name": "アイリスオーヤマ 自動かくはん式調理機 CHEF DRUM",
+    "model": "DAC-IB2-C"
+   }
+  }
+ },
+ "zojirushi-ee-dg50-hikaku": {
+  "name": "象印のスチーム式加湿器EE-DG50",
+  "main": "zojirushi-ee-dg50",
+  "products": {
+   "zojirushi-ee-dg50": {
+    "name": "象印 スチーム式加湿器 4.0L",
+    "model": "EE-DG50"
+   },
+   "iris-ahm-mhu60a": {
+    "name": "アイリスオーヤマ スチーム式加湿器 600ml",
+    "model": "AHM-MHU60A"
+   },
+   "dainichi-hd-rxt526": {
+    "name": "ダイニチ ハイブリッド式加湿器 RXT TYPE",
+    "model": "HD-RXT526"
+   }
+  }
+ },
+ "cosori-caf-l501-hikaku": {
+  "name": "COSORIノンフライヤー4.7L",
+  "main": "cosori-caf-l501",
+  "products": {
+   "cosori-caf-l501": {
+    "name": "COSORI PRO LE 4.7L ノンフライヤー",
+    "model": "CAF-L501-KJP"
+   },
+   "yamazen-yah-ac120": {
+    "name": "山善 ノンフライヤー 4.5L",
+    "model": "YAH-AC120"
+   },
+   "xiaomi-maf-w6051": {
+    "name": "Xiaomi エアフライヤー 6.5L",
+    "model": "MAF-W6051"
+   }
+  }
+ }
+}
