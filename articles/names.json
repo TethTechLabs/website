@@ -1,4 +1,22 @@
 {
+ "k-and-a-bbc-24-hikaku": {
+  "name": "ぶんぶんチョッパー スーパー5 BBC-24",
+  "main": "k-and-a-bbc-24",
+  "products": {
+   "k-and-a-bbc-24": {
+    "name": "ケイ・アンド・エー ぶんぶんチョッパー スーパー5",
+    "model": "BBC-24"
+   },
+   "toffy-k-hc7": {
+    "name": "ラドンナ Toffy マルチハンディチョッパー",
+    "model": "K-HC7"
+   },
+   "tfal-k43702": {
+    "name": "ティファール ハンディチョッパー＋ 900ml",
+    "model": "K43702"
+   }
+  }
+ },
  "anker-zolo-a1688-hikaku": {
   "name": "Anker Zolo Power Bank A1688",
   "main": "anker-zolo-a1688",
