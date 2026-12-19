@@ -17,6 +17,24 @@
    }
   }
  },
+ "zojirushi-rf-fb20-hikaku": {
+  "name": "象印のふとん乾燥機 RF-FB20",
+  "main": "zojirushi-rf-fb20",
+  "products": {
+   "zojirushi-rf-fb20": {
+    "name": "象印 ふとん乾燥機 スマートドライ",
+    "model": "RF-FB20"
+   },
+   "iris-fk-w3": {
+    "name": "アイリスオーヤマ ふとん乾燥機 カラリエ ツインノズル",
+    "model": "FK-W3-W"
+   },
+   "hitachi-hfk-vs5000": {
+    "name": "日立 ふとん乾燥機 アッとドライ",
+    "model": "HFK-VS5000"
+   }
+  }
+ },
  "anker-zolo-a1688-hikaku": {
   "name": "Anker Zolo Power Bank A1688",
   "main": "anker-zolo-a1688",
