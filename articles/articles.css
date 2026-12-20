@@ -106,3 +106,12 @@
 .aki-face { display: block; flex: none; width: 72px; height: 72px; max-width: none; }
 .aki-note p { margin: 0; line-height: 1.8; }
 .aki-note .aki-label { font-family: "Yomogi", "Klee One", "Hiragino Maru Gothic ProN", sans-serif; font-size: 0.875rem; color: #c8551f; margin-bottom: 2px; }
+
+/* 記事一覧：画像つきのカード */
+.idx-lead { font-size: 0.9375rem; line-height: 1.7; color: var(--text-muted); margin: 8px 0 4px; }
+.art-index .idx-list { display: grid; gap: 16px; }
+.art-index .idx-item a { height: 100%; margin: 0; padding: 0; overflow: hidden; }
+.idx-fig { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; background: #fffdf6; border-bottom: 1px solid var(--border); padding: 6px; }
+.idx-fig svg { display: block; width: 100%; height: 100%; }
+.idx-text { display: block; padding: 14px 16px 16px; }
+@media (min-width: 720px) { .art-index .idx-list { grid-template-columns: 1fr 1fr; } }
