@@ -115,3 +115,27 @@
 .idx-fig svg { display: block; width: 100%; height: 100%; }
 .idx-text { display: block; padding: 14px 16px 16px; }
 @media (min-width: 720px) { .art-index .idx-list { grid-template-columns: 1fr 1fr; } }
+
+/* 配色：チラシ（黄色の帯・白地・黒い枠・赤）。この CSS は /articles/ だけが読むので、本体サイトの色は変わらない。 */
+:root {
+  --paper: #ffffff; --off-white: #f2f2f2; --navy: #111111; --navy-dark: #111111; --navy-light: #444444;
+  --text: #111111; --text-muted: #444444; --text-light: #666666; --border: #111111; --border-soft: #cccccc;
+  --accent: #0068b7; --accent-soft: #fff7c2; --radius: 0px; --radius-lg: 0px; --shadow-sm: none;
+}
+.site-header { background: #ffe100; border-bottom: 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.art-logo, .art-logo:hover { font-family: "Mochiy Pop One", "Noto Sans JP", sans-serif; font-weight: 400; font-size: 1.125rem; letter-spacing: 0; color: #111111; }
+.header-inner { padding: 0 18px; }
+.buy { border-radius: 0; }
+.idx-item a, .product-card { border-width: 2px; }
+.art-body h2 { border-bottom: 4px solid #ffe100; }
+.aki-note { background: #ffffff; border: 2px solid #111111; border-radius: 0; }
+.aki-note .aki-label { color: #d7000f; }
+.idx-fig { background: #ffffff; }
+.idx-lead { margin-top: 0; }
+
+/* 題字（記事一覧の帯） */
+.idx-header { position: static; height: auto; }
+.idx-header .header-inner { max-width: 720px; height: auto; padding: 22px 18px 24px; }
+.idx-logo { font-family: "Mochiy Pop One", "Noto Sans JP", sans-serif; font-weight: 400; color: #111111; line-height: 1.15; letter-spacing: 0; }
+.idx-logo span { display: block; white-space: nowrap; font-size: min(10.6vw, 3.5rem); }
+.idx-logo span:first-child { font-size: min(21vw, 7rem); margin-left: -0.03em; }
