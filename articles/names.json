@@ -1,4 +1,22 @@
 {
+ "yamazaki-tower-3304-hikaku": {
+  "name": "山崎実業 tower ダンボールストッカー 3304",
+  "main": "yamazaki-tower-3304",
+  "products": {
+   "yamazaki-tower-3304": {
+    "name": "山崎実業 ダンボールストッカー タワー",
+    "model": "3303／3304"
+   },
+   "iris-cbs-350": {
+    "name": "アイリスオーヤマ 段ボールストッカー",
+    "model": "CBS-350"
+   },
+   "nitori-3584215": {
+    "name": "ニトリ 段ボールストッカー",
+    "model": "3584215"
+   }
+  }
+ },
  "k-and-a-bbc-24-hikaku": {
   "name": "ぶんぶんチョッパー スーパー5 BBC-24",
   "main": "k-and-a-bbc-24",
