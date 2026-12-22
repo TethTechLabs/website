@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://tethtechlabs.com/articles/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -114,6 +114,18 @@
   <url>
     <loc>https://tethtechlabs.com/articles/yamazaki-tower-3304-hikaku/</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tethtechlabs.com/articles/recolte-rsy-2-hikaku/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tethtechlabs.com/articles/fujihoro-tp-20k-hikaku/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
