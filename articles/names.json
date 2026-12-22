@@ -1,4 +1,40 @@
 {
+ "recolte-rsy-2-hikaku": {
+  "name": "レコルト 自動調理ポット RSY-2",
+  "main": "recolte-rsy-2",
+  "products": {
+   "recolte-rsy-2": {
+    "name": "レコルト 自動調理ポット",
+    "model": "RSY-2"
+   },
+   "tescom-tec-a04ms": {
+    "name": "テスコム スープメーカー",
+    "model": "TEC-A04MS-W"
+   },
+   "ninja-soupi-qh201j": {
+    "name": "シャークニンジャ（Ninja） SOUPi オートスープメーカー",
+    "model": "QH201J"
+   }
+  }
+ },
+ "fujihoro-tp-20k-hikaku": {
+  "name": "富士ホーロー 角型天ぷら鍋 TP-20K",
+  "main": "fujihoro-tp-20k",
+  "products": {
+   "fujihoro-tp-20k": {
+    "name": "富士ホーロー 角型天ぷら鍋 温度計付き",
+    "model": "TP-20K.W"
+   },
+   "wahei-rb-2701": {
+    "name": "和平フレイズ ポコフリット IH対応角型揚げ鍋",
+    "model": "RB-2701"
+   },
+   "takagi-ht-kbw": {
+    "name": "高木金属工業 IH対応ホーロー天ぷら鍋 角型",
+    "model": "HT-KBW"
+   }
+  }
+ },
  "yamazaki-tower-3304-hikaku": {
   "name": "山崎実業 tower ダンボールストッカー 3304",
   "main": "yamazaki-tower-3304",
