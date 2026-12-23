@@ -1,4 +1,22 @@
 {
+ "bruno-boe021-hikaku": {
+  "name": "BRUNO コンパクトホットプレート BOE021",
+  "main": "bruno-boe021",
+  "products": {
+   "bruno-boe021": {
+    "name": "BRUNO（ブルーノ） コンパクトホットプレート",
+    "model": "BOE021"
+   },
+   "recolte-rhp-4tpst": {
+    "name": "レコルト ホットプレート タコヤキプレートセット",
+    "model": "RHP-4TPST"
+   },
+   "zojirushi-ej-de30": {
+    "name": "象印 デイリーコンパクトプレート",
+    "model": "EJ-DE30"
+   }
+  }
+ },
  "recolte-rsy-2-hikaku": {
   "name": "レコルト 自動調理ポット RSY-2",
   "main": "recolte-rsy-2",
