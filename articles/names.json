@@ -17,6 +17,24 @@
    }
   }
  },
+ "siroca-sq-d151-hikaku": {
+  "name": "シロカ おうちいろり SQ-D151",
+  "main": "siroca-sq-d151",
+  "products": {
+   "siroca-sq-d151": {
+    "name": "シロカ おうちいろり",
+    "model": "SQ-D151"
+   },
+   "bruno-boe109": {
+    "name": "BRUNO コンパクトグリルホットプレート",
+    "model": "BOE109"
+   },
+   "yamazen-ygmc-fx130": {
+    "name": "山善 XGRILL PREMIUM",
+    "model": "YGMC-FX130"
+   }
+  }
+ },
  "bruno-boe021-hikaku": {
   "name": "BRUNO コンパクトホットプレート BOE021",
   "main": "bruno-boe021",
