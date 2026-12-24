@@ -89,7 +89,6 @@
 
 /* 記事の区画の名前（運営元の屋号は前に出さず、フッターに小さく置く） */
 .art-logo { font-size: 1rem; }
-.art-operator { font-size: 0.75rem; opacity: 0.75; margin-top: 6px; }
 
 /* 広告の表記：枠やバッジは付けず、日付の下に小さく置く。ボタンの下にも書く。 */
 .pr-notice { background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 28px; font-size: 0.75rem; color: var(--text-light); }
@@ -139,3 +138,7 @@
 .idx-logo { font-family: "Mochiy Pop One", "Noto Sans JP", sans-serif; font-weight: 400; color: #111111; line-height: 1.15; letter-spacing: 0; }
 .idx-logo span { display: block; white-space: nowrap; font-size: min(10.6vw, 3.5rem); }
 .idx-logo span:first-child { font-size: min(21vw, 7rem); margin-left: -0.03em; }
+.art-quote { background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--text-light); border-radius: 8px; padding: 12px 14px; margin: 1em 0; font-size: 0.9375rem; }
+.art-quote p { margin: 0; white-space: pre-wrap; }
+.art-quote cite { display: block; margin-top: 6px; font-size: 0.75rem; font-style: normal; color: var(--text-muted); }
+.art-quote cite::before { content: "出典："; }
