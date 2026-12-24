@@ -1,4 +1,22 @@
 {
+ "repronizer-4d-plus-hikaku": {
+  "name": "レプロナイザー 4D Plus（REP4DS-JP）",
+  "main": "repronizer-4d-plus",
+  "products": {
+   "repronizer-4d-plus": {
+    "name": "バイオプログラミング（リュミエリーナ） ヘアドライヤー レプロナイザー 4D Plus",
+    "model": "REP4DS-JP"
+   },
+   "dyson-hd16": {
+    "name": "ダイソン Dyson Supersonic Nural Shine ヘアドライヤー",
+    "model": "HD16 DBBC"
+   },
+   "refa-beautech-bx": {
+    "name": "MTG（ReFa） リファビューテック ドライヤー BX",
+    "model": "RE-BQ-03A"
+   }
+  }
+ },
  "bruno-boe021-hikaku": {
   "name": "BRUNO コンパクトホットプレート BOE021",
   "main": "bruno-boe021",
