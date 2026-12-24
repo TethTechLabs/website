@@ -1,4 +1,22 @@
 {
+ "sharp-ec-cr1-hikaku": {
+  "name": "シャープ RACTIVE Air STATION EC-CR1",
+  "main": "sharp-ec-cr1",
+  "products": {
+   "sharp-ec-cr1": {
+    "name": "シャープ RACTIVE Air STATION",
+    "model": "EC-CR1"
+   },
+   "dyson-v10-optic-dok": {
+    "name": "ダイソン V10 Optic + Auto-empty Dok",
+    "model": "SV55 FF PL DOK"
+   },
+   "shark-lc950j": {
+    "name": "シャークニンジャ（Shark） ActiClean",
+    "model": "LC950J"
+   }
+  }
+ },
  "repronizer-4d-plus-hikaku": {
   "name": "レプロナイザー 4D Plus（REP4DS-JP）",
   "main": "repronizer-4d-plus",

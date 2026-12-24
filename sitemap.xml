@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://tethtechlabs.com/articles/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://tethtechlabs.com/articles/kurashi/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -168,6 +168,12 @@
   <url>
     <loc>https://tethtechlabs.com/articles/siroca-sq-d151-hikaku/</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tethtechlabs.com/articles/sharp-ec-cr1-hikaku/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
