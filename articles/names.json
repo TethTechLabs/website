@@ -1,4 +1,22 @@
 {
+ "delonghi-rhj45m1115-hikaku": {
+  "name": "ジャパネット デロンギ RHJ45M1115",
+  "main": "delonghi-rhj35m1015",
+  "products": {
+   "delonghi-rhj35m1015": {
+    "name": "デロンギ アミカルド オイルヒーター",
+    "model": "RHJ35M1015-BK"
+   },
+   "delonghi-rhj45m0912": {
+    "name": "デロンギ アミカルド オイルヒーター",
+    "model": "RHJ45M0912-SG"
+   },
+   "delonghi-rhj65l0915": {
+    "name": "デロンギ ユニカルド オイルヒーター",
+    "model": "RHJ65L0915"
+   }
+  }
+ },
  "sharp-ec-cr1-hikaku": {
   "name": "シャープ RACTIVE Air STATION EC-CR1",
   "main": "sharp-ec-cr1",
