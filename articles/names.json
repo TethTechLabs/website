@@ -1,4 +1,22 @@
 {
+ "yamazen-yen-s140-hikaku": {
+  "name": "山善 卓上IH YEN-S140",
+  "main": "yamazen-yen-s140",
+  "products": {
+   "yamazen-yen-s140": {
+    "name": "山善 IHクッキングヒーター",
+    "model": "YEN-S140"
+   },
+   "iris-ihk-t391": {
+    "name": "アイリスオーヤマ IHコンロ 1400W",
+    "model": "IHK-T391-B"
+   },
+   "koizumi-kih-1407": {
+    "name": "コイズミ IHクッキングヒーター",
+    "model": "KIH-1407/H"
+   }
+  }
+ },
  "delonghi-rhj45m1115-hikaku": {
   "name": "ジャパネット デロンギ RHJ45M1115",
   "main": "delonghi-rhj35m1015",
@@ -32,6 +50,24 @@
    "shark-lc950j": {
     "name": "シャークニンジャ（Shark） ActiClean",
     "model": "LC950J"
+   }
+  }
+ },
+ "siroca-cm-6c271-hikaku": {
+  "name": "シロカ カフェばこPRO CM-6C271",
+  "main": "siroca-cm-6c271",
+  "products": {
+   "siroca-cm-6c271": {
+    "name": "シロカ コーン式全自動コーヒーメーカー カフェばこPRO",
+    "model": "CM-6C271"
+   },
+   "panasonic-nc-a58": {
+    "name": "パナソニック 沸騰浄水コーヒーメーカー",
+    "model": "NC-A58"
+   },
+   "tiger-adg-a060": {
+    "name": "タイガー 全自動コーヒーメーカー HYBRID BREW",
+    "model": "ADG-A060"
    }
   }
  },
