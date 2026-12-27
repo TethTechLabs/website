@@ -1,4 +1,22 @@
 {
+ "irobot-roomba-mini-f155260-hikaku": {
+  "name": "ルンバ ミニ F155260",
+  "main": "irobot-roomba-mini-autoempty",
+  "products": {
+   "irobot-roomba-mini-autoempty": {
+    "name": "アイロボット Roomba Mini + AutoEmpty 充電ステーション",
+    "model": "F155260"
+   },
+   "switchbot-k11-plus": {
+    "name": "SwitchBot ロボット掃除機 K11+",
+    "model": "W3003101"
+   },
+   "eufy-auto-empty-c10": {
+    "name": "Anker Eufy Robot Vacuum Auto-Empty C10",
+    "model": "T2292"
+   }
+  }
+ },
  "yamazen-yen-s140-hikaku": {
   "name": "山善 卓上IH YEN-S140",
   "main": "yamazen-yen-s140",
