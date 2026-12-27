@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://tethtechlabs.com/articles/kurashi/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -192,6 +192,12 @@
   <url>
     <loc>https://tethtechlabs.com/articles/siroca-cm-6c271-hikaku/</loc>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tethtechlabs.com/articles/irobot-roomba-mini-f155260-hikaku/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
