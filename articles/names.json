@@ -1,4 +1,22 @@
 {
+ "zojirushi-nw-nc10-hikaku": {
+  "name": "象印の炎舞炊きNW-NC10",
+  "main": "zojirushi-nw-nc10",
+  "products": {
+   "zojirushi-nw-nc10": {
+    "name": "象印 圧力IH炊飯ジャー 炎舞炊き 5.5合",
+    "model": "NW-NC10"
+   },
+   "panasonic-sr-x710e": {
+    "name": "パナソニック 可変圧力IHジャー炊飯器 ビストロ 5.5合",
+    "model": "SR-X710E"
+   },
+   "tiger-jrl-a100": {
+    "name": "タイガー 土鍋圧力IHジャー炊飯器 土鍋ご泡火炊き 5.5合",
+    "model": "JRL-A100"
+   }
+  }
+ },
  "irobot-roomba-mini-f155260-hikaku": {
   "name": "ルンバ ミニ F155260",
   "main": "irobot-roomba-mini-autoempty",
