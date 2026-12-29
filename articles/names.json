@@ -1,4 +1,22 @@
 {
+ "iris-ijd-i50-hikaku": {
+  "name": "アイリスオーヤマの除湿機 IJD-I50",
+  "main": "iris-ijd-i50",
+  "products": {
+   "iris-ijd-i50": {
+    "name": "アイリスオーヤマ サーキュレーター衣類乾燥除湿機",
+    "model": "IJD-I50"
+   },
+   "sharp-cv-u60": {
+    "name": "シャープ プラズマクラスター衣類乾燥除湿機",
+    "model": "CV-U60"
+   },
+   "corona-cd-s6326": {
+    "name": "コロナ 衣類乾燥除湿機 Sシリーズ",
+    "model": "CD-S6326"
+   }
+  }
+ },
  "zojirushi-nw-nc10-hikaku": {
   "name": "象印の炎舞炊きNW-NC10",
   "main": "zojirushi-nw-nc10",
