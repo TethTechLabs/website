@@ -161,7 +161,7 @@
   </url>
   <url>
     <loc>https://tethtechlabs.com/articles/gadget/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -210,6 +210,18 @@
   <url>
     <loc>https://tethtechlabs.com/articles/iris-ijd-i50-hikaku/</loc>
     <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tethtechlabs.com/articles/anker-soundcore-p31i-hikaku/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tethtechlabs.com/articles/flexispot-e7-hikaku/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
