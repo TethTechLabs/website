@@ -1,4 +1,40 @@
 {
+ "anker-soundcore-p31i-hikaku": {
+  "name": "Anker Soundcore P31i",
+  "main": "anker-soundcore-p31i",
+  "products": {
+   "anker-soundcore-p31i": {
+    "name": "Anker Soundcore P31i",
+    "model": "D1202"
+   },
+   "sony-wf-c510": {
+    "name": "ソニー WF-C510",
+    "model": "WF-C510"
+   },
+   "jbl-wave-buds-2": {
+    "name": "JBL WAVE BUDS 2",
+    "model": "JBLWBUDS2"
+   }
+  }
+ },
+ "flexispot-e7-hikaku": {
+  "name": "FlexiSpotの電動昇降デスク E7",
+  "main": "flexispot-e7",
+  "products": {
+   "flexispot-e7": {
+    "name": "FlexiSpot 電動昇降デスク E7",
+    "model": "E7"
+   },
+   "kokuyo-standsit-w-1407": {
+    "name": "コクヨ 電動昇降デスク STANDSIT-W幅140cm",
+    "model": "DSW-TK1407SA1"
+   },
+   "yamazen-78307-140": {
+    "name": "山善 電動昇降デスク ハイグレード天板 電源タップ付き",
+    "model": "ELD-FS／U1400"
+   }
+  }
+ },
  "iris-ijd-i50-hikaku": {
   "name": "アイリスオーヤマの除湿機 IJD-I50",
   "main": "iris-ijd-i50",
